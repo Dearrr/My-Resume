@@ -113,14 +113,15 @@ export const ResumeButton = styled("a")`
   -moz-appearance: button;
   appearance: button;
   text-decoration: none;
-  width: 95%;
-  max-width: 300px;
+  display: inline-block;
+  width: fit-content;
   text-align: center;
-  padding: 16px 0;
-  color: ${({ theme }) => theme.white};
-  border-radius: 20px;
+  padding: 14px 44px;
+  color: #fff;
+  letter-spacing: 0.3px;
+  border-radius: 999px;
   cursor: pointer;
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 600;
   transition: all 0.2s ease-in-out !important;
   background: hsla(271, 100%, 50%, 1);
@@ -136,8 +137,8 @@ export const ResumeButton = styled("a")`
   }
 
   @media (max-width: 640px) {
-    padding: 12px 0;
-    font-size: 18px;
+    padding: 12px 32px;
+    font-size: 16px;
   }
 `;
 

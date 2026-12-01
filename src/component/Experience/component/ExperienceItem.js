@@ -15,7 +15,7 @@ const ExperienceItem = ({ experience }) => {
   return (
     <Card>
       <Stack gap={"12px"} flexDirection={"row"}>
-        <ExperienceImage src={experience.img} />
+        {experience.img && <ExperienceImage src={experience.img} />}
         <Stack>
           <Role>{experience.role}</Role>
           <Company>{experience.company}</Company>
